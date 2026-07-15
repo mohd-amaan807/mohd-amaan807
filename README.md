@@ -1,4 +1,3 @@
-
 # 💫 About Me:
 👨‍💻 Junior AI/ML Engineer with a background in Java, JavaScript, and HTML<br>🎯 Transitioned from web/software development into applied AI/ML<br>🛠️ Building practical, real-world ML projects and production-style applications<br>🌱 Continuously strengthening my Python and machine learning foundations<br>🤝 Open to collaboration and new opportunities in AI/ML
 
